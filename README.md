@@ -13,7 +13,6 @@
 <br/>
 
 [![X (Twitter)](https://img.shields.io/badge/X-Tehrani__system-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/Tehrani_system)
-<img src="https://komarev.com/ghpvc/?username=Sina-TehraniFard&color=26d0ce&style=for-the-badge&label=Profile+Views" alt="profile views"/>
 
 </div>
 
