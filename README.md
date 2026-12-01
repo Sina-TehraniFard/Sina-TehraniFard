@@ -81,7 +81,7 @@ Claude Code のプラグイン／スキル群や AI-DLC（AI 駆動の開発ラ�
 ## Experience
 
 <!-- experience-years:start -->
-**Career:** 4 yrs 1 mo （Since Oct 2022）
+**Career:** 4 yrs 2 mos （Since Oct 2022）
 <!-- experience-years:end -->
 
 | プロジェクト | 期間 | 役割 |
